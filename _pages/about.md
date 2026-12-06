@@ -26,7 +26,8 @@ I am broadly interested in applications of natural language processing for compu
 
 ### **News**
 
-- [Oct 2026] I was a panellist at the ELIZA forum on "Misinformation, Disinformation, and the Fate of Democracy" in Darmstadt
+- [Dec 2026] I was a guest speaker at the University of Groningen for a workshop on AI-generated multimodal misinformation
+- [Oct 2026] I was a panelist at the ELIZA forum on "Misinformation, Disinformation, and the Fate of Democracy" in Darmstadt
 - [Oct 2026] New preprint on AI-generated misinformation detection: [MIC](https://arxiv.org/abs/2609.33441)
 - [August 2026] Three papers accepted at EMNLP 2026: [ChartAttack](https://arxiv.org/abs/2601.12983) (Main), [M4FC](https://arxiv.org/abs/2510.23508) (Findings), and [NewsRECON](https://arxiv.org/abs/2601.14121) (Findings)
 - [August 2026] I presented our research on misleading charts at Linköping University 
