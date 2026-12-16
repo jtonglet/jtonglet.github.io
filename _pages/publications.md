@@ -5,6 +5,8 @@ permalink: /publications/
 author_profile: true
 ---
 
+{% include custom-styles.html %}
+
 <div class="filter-bar" id="filterBar">
   <button class="filter-chip is-active" data-topic="all">All</button>
   <button class="filter-chip" data-topic="fact-checking">Multimodal fact-checking</button>

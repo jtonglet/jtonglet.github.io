@@ -5,6 +5,8 @@ permalink: /teaching/
 author_profile: true
 ---
 
+{% include custom-styles.html %}
+
 <article class="teach-card">
   <div class="teach-top">
     <span class="pill">Fall 2024</span>

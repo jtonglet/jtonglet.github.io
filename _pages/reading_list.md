@@ -8,6 +8,8 @@ redirect_from:
   - "/reading_list.html"
 ---
 
+{% include custom-styles.html %}
+
 <p class="lead">A non-exhaustive list of books I read and enjoyed.</p>
 
 <h2 class="sec">Belgium</h2>

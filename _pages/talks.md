@@ -5,6 +5,8 @@ permalink: /talks/
 author_profile: true
 ---
 
+{% include custom-styles.html %}
+
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 
 <div id="talkmap"></div>

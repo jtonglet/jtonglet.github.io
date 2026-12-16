@@ -5,6 +5,8 @@ permalink: /projects/
 author_profile: true
 ---
 
+{% include custom-styles.html %}
+
 <section class="project">
   <div class="project__media">
     <img src="/images/illustration_web_image_contextualization.png" alt="Image contextualization project illustration">

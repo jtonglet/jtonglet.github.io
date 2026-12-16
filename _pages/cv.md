@@ -7,6 +7,8 @@ redirect_from:
   - /resume
 ---
 
+{% include custom-styles.html %}
+
 <p class="cv-role">ELLIS PhD Student in Computer Science</p>
 <p class="cv-affil">TU Darmstadt (UKP Lab) &amp; KU Leuven · Multimodal fact-checking</p>
 <div class="cv-actions">
