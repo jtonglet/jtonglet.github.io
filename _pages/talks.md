@@ -97,8 +97,8 @@ author_profile: true
   ];
   var colors = {talk:'#3f7cac', conf:'#c07a3e', edu:'#5a8a5a'};
   var map = L.map('talkmap', {scrollWheelZoom:false});
-  L.tileLayer('https://{s}.basemap.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-    maxZoom:19, subdomains:'abcd', attribution:'© OpenStreetMap contributors, © CARTO'
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom:19, attribution:'© OpenStreetMap contributors'
   }).addTo(map);
   var bounds = [];
   places.forEach(function(p){
