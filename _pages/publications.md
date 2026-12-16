@@ -5,75 +5,216 @@ permalink: /publications/
 author_profile: true
 ---
 
-## Conference papers
+<div class="filter-bar" id="filterBar">
+  <button class="filter-chip is-active" data-topic="all">All</button>
+  <button class="filter-chip" data-topic="fact-checking">Multimodal fact-checking</button>
+  <button class="filter-chip" data-topic="charts">Misleading charts</button>
+  <button class="filter-chip" data-topic="geolocation">Geolocation</button>
+</div>
 
-**ChartAttack: Testing the Vulnerability of LLMs to Malicious Prompting in Chart Generation** <br>
-Jesus-German Ortiz-Barajas, **Jonathan Tonglet**, Vivek Gupta, Iryna Gurevych <br>
-EMNLP (main). 2026. <br>
-📄[preprint](https://arxiv.org/abs/2601.12983) 💻[code](https://github.com/insait-institute/chartAttack) 🤗[data](https://huggingface.co/datasets/jgermanmx/AttackViz) <br>
+<p class="empty-msg" id="emptyMsg">No publications match this topic.</p>
 
-**M4FC: a Multimodal, Multilingual, Multicultural, Multitask Real-World Fact-Checking Dataset** <br>
-Jiahui Geng, **Jonathan Tonglet**, Iryna Gurevych <br>
-EMNLP (findings). 2026. <br>
-📄[preprint](https://www.arxiv.org/abs/2510.23508) 💻[code](https://github.com/UKPLab/M4FC) 📝[project](https://ukplab.github.io/M4FC/) <br>
+<section class="pub-group" data-group>
+  <h2 class="pub-group__title">Conference papers</h2>
 
-**NewsRECON: News Article Retrieval for Image Contextualization** <br>
-**Jonathan Tonglet**, Iryna Gurevych, Tinne Tuytelaars, Marie-Francine Moens <br>
-EMNLP (findings). 2026. <br>
-📄[preprint](https://arxiv.org/abs/2601.14121) 💻[code](https://github.com/jtonglet/emnlp2026-newsrecon)  <br>
+  <article class="pub-card" data-topics="charts">
+    <div class="pub-card__side"><span class="venue-pill">EMNLP<small>main · 2026</small></span></div>
+    <div class="pub-card__body">
+      <h3 class="pub-title">ChartAttack: Testing the Vulnerability of LLMs to Malicious Prompting in Chart Generation</h3>
+      <p class="pub-authors">Jesus-German Ortiz-Barajas, <span class="me">Jonathan Tonglet</span>, Vivek Gupta, Iryna Gurevych</p>
+      <div class="pub-links">
+        <a class="chip" href="https://arxiv.org/abs/2601.12983">📄 Preprint</a>
+        <a class="chip" href="https://github.com/insait-institute/chartAttack">💻 Code</a>
+        <a class="chip" href="https://huggingface.co/datasets/jgermanmx/AttackViz">🤗 Data</a>
+      </div>
+    </div>
+  </article>
 
-**Is this Chart Lying to me? Automating the Detection of Misleading Visualizations** <br>
-**Jonathan Tonglet**, Jan Zimny, Tinne Tuytelaars, Iryna Gurevych <br>
-ACL (main). 2026. <br>
-📄[paper](https://aclanthology.org/2026.acl-long.398/) 💻[code](https://github.com/UKPLab/acl2026-misviz) 📝[project](https://ukplab.github.io/acl2026-misviz/) 🤗[data](https://huggingface.co/datasets/UKPLab/misviz) <br>
+  <article class="pub-card" data-topics="fact-checking">
+    <div class="pub-card__side"><span class="venue-pill">EMNLP<small>findings · 2026</small></span></div>
+    <div class="pub-card__body">
+      <h3 class="pub-title">M4FC: A Multimodal, Multilingual, Multicultural, Multitask Real-World Fact-Checking Dataset</h3>
+      <p class="pub-authors">Jiahui Geng<span class="eq">🎓</span>, <span class="me">Jonathan Tonglet</span><span class="eq">🎓</span>, Iryna Gurevych</p>
+      <div class="pub-links">
+        <a class="chip" href="https://www.arxiv.org/abs/2510.23508">📄 Preprint</a>
+        <a class="chip" href="https://github.com/UKPLab/M4FC">💻 Code</a>
+        <a class="chip" href="https://ukplab.github.io/M4FC/">📝 Project</a>
+      </div>
+    </div>
+  </article>
 
-**Protecting Multimodal Large Language Models Against Misleading Visualizations** <br>
-**Jonathan Tonglet**, Tinne Tuytelaars, Marie-Francine Moens, Iryna Gurevych <br>
-ACL (main). 2026. <br>
-📄[paper](https://aclanthology.org/2026.acl-long.377/) 💻[code](https://github.com/UKPLab/acl2026-misleading-visualizations) 📝[project](https://ukplab.github.io/acl2026-misleading-visualizations/)  <br>
+  <article class="pub-card" data-topics="fact-checking">
+    <div class="pub-card__side"><span class="venue-pill">EMNLP<small>findings · 2026</small></span></div>
+    <div class="pub-card__body">
+      <h3 class="pub-title">NewsRECON: News Article Retrieval for Image Contextualization</h3>
+      <p class="pub-authors"><span class="me">Jonathan Tonglet</span>, Iryna Gurevych, Tinne Tuytelaars, Marie-Francine Moens</p>
+      <div class="pub-links">
+        <a class="chip" href="https://arxiv.org/abs/2601.14121">📄 Preprint</a>
+        <a class="chip" href="https://github.com/jtonglet/arxiv2025-newsrecon">💻 Code</a>
+      </div>
+    </div>
+  </article>
 
-**COVE: COntext and VEracity Prediction for Out-of-Context Images** <br>
-**Jonathan Tonglet**, Gabriel Thiem, Iryna Gurevych <br>
-NAACL (main). 2025. <br>
-📄[paper](https://aclanthology.org/2025.naacl-long.102/) 💻[code](https://github.com/UKPLab/naacl2025-cove)
+  <article class="pub-card" data-topics="charts">
+    <div class="pub-card__side"><span class="venue-pill">ACL<small>main · 2026</small></span></div>
+    <div class="pub-card__body">
+      <h3 class="pub-title">Is this Chart Lying to me? Automating the Detection of Misleading Visualizations</h3>
+      <p class="pub-authors"><span class="me">Jonathan Tonglet</span><span class="eq">🎓</span>, Jan Zimny<span class="eq">🎓</span>, Tinne Tuytelaars, Iryna Gurevych</p>
+      <div class="pub-links">
+        <a class="chip" href="https://arxiv.org/abs/2508.21675">📄 Paper</a>
+        <a class="chip" href="https://github.com/UKPLab/arxiv2025-misviz">💻 Code</a>
+        <a class="chip" href="https://ukplab.github.io/arxiv2025-misviz/">📝 Project</a>
+        <a class="chip" href="https://huggingface.co/datasets/UKPLab/misviz">🤗 Data</a>
+      </div>
+    </div>
+  </article>
 
-**"Image, Tell me Your Story!" Predicting the Original Meta-Context of Visual Misinformation** <br>
-**Jonathan Tonglet**, Marie-Francine Moens, Iryna Gurevych <br>
-EMNLP (main). 2024.<br>
-📄[paper](https://aclanthology.org/2024.emnlp-main.448/) 💻[code](https://github.com/UKPLab/5pils)
+  <article class="pub-card" data-topics="charts">
+    <div class="pub-card__side"><span class="venue-pill">ACL<small>main · 2026</small></span></div>
+    <div class="pub-card__body">
+      <h3 class="pub-title">Protecting Multimodal Large Language Models Against Misleading Visualizations</h3>
+      <p class="pub-authors"><span class="me">Jonathan Tonglet</span>, Tinne Tuytelaars, Marie-Francine Moens, Iryna Gurevych</p>
+      <div class="pub-links">
+        <a class="chip" href="https://arxiv.org/abs/2502.20503">📄 Paper</a>
+        <a class="chip" href="https://github.com/UKPLab/arxiv2025-misleading-visualizations">💻 Code</a>
+        <a class="chip" href="https://ukplab.github.io/arxiv2025-misleading-visualizations/">📝 Project</a>
+      </div>
+    </div>
+  </article>
 
-**SEER: A Knapsack Approach to Exemplar Selection for In-Context HybridQA** <br>
-**Jonathan Tonglet**, Manon Reusens, Philipp Borchert, Bart Baesens <br>
-EMNLP (main). 2023. <br>
-📄[paper](https://aclanthology.org/2023.emnlp-main.837/) 💻[code](https://github.com/jtonglet/SEER)
+  <article class="pub-card" data-topics="fact-checking">
+    <div class="pub-card__side"><span class="venue-pill">NAACL<small>main · 2025</small></span></div>
+    <div class="pub-card__body">
+      <h3 class="pub-title">COVE: COntext and VEracity Prediction for Out-of-Context Images</h3>
+      <p class="pub-authors"><span class="me">Jonathan Tonglet</span>, Gabriel Thiem, Iryna Gurevych</p>
+      <div class="pub-links">
+        <a class="chip" href="https://aclanthology.org/2025.naacl-long.102/">📄 Paper</a>
+        <a class="chip" href="https://github.com/UKPLab/naacl2025-cove">💻 Code</a>
+      </div>
+    </div>
+  </article>
 
-## Journal papers
+  <article class="pub-card" data-topics="fact-checking">
+    <div class="pub-card__side"><span class="venue-pill">EMNLP<small>main · 2024</small></span></div>
+    <div class="pub-card__body">
+      <h3 class="pub-title">“Image, Tell me Your Story!” Predicting the Original Meta-Context of Visual Misinformation</h3>
+      <p class="pub-authors"><span class="me">Jonathan Tonglet</span>, Marie-Francine Moens, Iryna Gurevych</p>
+      <div class="pub-links">
+        <a class="chip" href="https://aclanthology.org/2024.emnlp-main.448/">📄 Paper</a>
+        <a class="chip" href="https://github.com/UKPLab/5pils">💻 Code</a>
+      </div>
+    </div>
+  </article>
 
-**Evaluating Text Classification: A Benchmark Study** <br>
-Manon Reusens, Alexander Stevens, **Jonathan Tonglet**, Johanness De Smedt, <br> Wouter Verbeke, Seppe vanden Broucke, Bart Baesens <br>
-Expert Systems with Applications. 2024.<br>
-📄[paper](https://www.sciencedirect.com/science/article/abs/pii/S0957417424011680) 💻[code](https://github.com/manon-reusens/text-classification-benchmark)
+  <article class="pub-card" data-topics="">
+    <div class="pub-card__side"><span class="venue-pill">EMNLP<small>main · 2023</small></span></div>
+    <div class="pub-card__body">
+      <h3 class="pub-title">SEER: A Knapsack Approach to Exemplar Selection for In-Context HybridQA</h3>
+      <p class="pub-authors"><span class="me">Jonathan Tonglet</span>, Manon Reusens, Philipp Borchert, Bart Baesens</p>
+      <div class="pub-links">
+        <a class="chip" href="https://aclanthology.org/2023.emnlp-main.837/">📄 Paper</a>
+        <a class="chip" href="https://github.com/jtonglet/SEER">💻 Code</a>
+      </div>
+    </div>
+  </article>
+</section>
 
-**Predicting the Demographics of Twitter Users with Programmatic Weak Supervision** <br>
-**Jonathan Tonglet**, Astrid Jehoul, Manon Reusens, Michael Reusens, Bart Baesens <br>
-Transactions in Operations Research. 2024. <br>
-📄[paper](https://link.springer.com/article/10.1007/s11750-024-00666-y) 💻[code](https://github.com/jtonglet/Demographics-PWS) <br>
+<section class="pub-group" data-group>
+  <h2 class="pub-group__title">Journal papers</h2>
 
-## Preprints
+  <article class="pub-card" data-topics="">
+    <div class="pub-card__side"><span class="venue-pill">ESWA<small>journal · 2024</small></span></div>
+    <div class="pub-card__body">
+      <h3 class="pub-title">Evaluating Text Classification: A Benchmark Study</h3>
+      <p class="pub-authors">Manon Reusens, Alexander Stevens, <span class="me">Jonathan Tonglet</span>, Johannes De Smedt, Wouter Verbeke, Seppe vanden Broucke, Bart Baesens</p>
+      <div class="pub-links">
+        <a class="chip" href="https://www.sciencedirect.com/science/article/abs/pii/S0957417424011680">📄 Paper</a>
+        <a class="chip" href="https://github.com/manon-reusens/text-classification-benchmark">💻 Code</a>
+      </div>
+    </div>
+  </article>
 
-**MIC: Explaining Image-Claim Inconsistencies in AI-Generated Multimodal Misinformation** <br>
-Ruihong Zeng, Jonathan Tonglet, Preslav Nakov, Iryna Gurevych <br>
-arXiv preprint. 2026. <br>
-📄[preprint](https://arxiv.org/abs/2609.33441) 💻[code](https://github.com/UKPLab/arxiv2026-mic)
+  <article class="pub-card" data-topics="">
+    <div class="pub-card__side"><span class="venue-pill">TOP<small>journal · 2024</small></span></div>
+    <div class="pub-card__body">
+      <h3 class="pub-title">Predicting the Demographics of Twitter Users with Programmatic Weak Supervision</h3>
+      <p class="pub-authors"><span class="me">Jonathan Tonglet</span><span class="eq">🎓</span>, Astrid Jehoul<span class="eq">🎓</span>, Manon Reusens, Michael Reusens, Bart Baesens</p>
+      <div class="pub-links">
+        <a class="chip" href="https://link.springer.com/article/10.1007/s11750-024-00666-y">📄 Paper</a>
+        <a class="chip" href="https://github.com/jtonglet/Demographics-PWS">💻 Code</a>
+      </div>
+    </div>
+  </article>
+</section>
 
-**Last Translation Benchmark** <br>
-LTB authors and data contributors (200+) <br>
-arXiv preprint. 2026. <br>
-📄[preprint](https://arxiv.org/abs/2609.04173) 🤗[data](https://huggingface.co/datasets/zouhar/last-translation-benchmark)
+<section class="pub-group" data-group>
+  <h2 class="pub-group__title">Preprints</h2>
 
-**Geolocation with Real Human Gameplay Data: A Large-Scale Dataset and Human-Like Reasoning Framework** <br>
-Zirui Song, Jingpu Yang, Yuan Huang, **Jonathan Tonglet**, Zeyu Zhang, <br> Tao Cheng, Meng Fang, Iryna Gurevych, Xiuying Chen <br>
-arXiv preprint. 2025. <br>
-📄[preprint](https://arxiv.org/abs/2502.13759) 🤗[data](https://huggingface.co/datasets/ShirohAO/tuxun)
+  <article class="pub-card" data-topics="fact-checking">
+    <div class="pub-card__side"><span class="venue-pill">arXiv<small>preprint · 2026</small></span></div>
+    <div class="pub-card__body">
+      <h3 class="pub-title">MIC: Explaining Image-Claim Inconsistencies in AI-Generated Multimodal Misinformation</h3>
+      <p class="pub-authors">Ruihong Zeng, <span class="me">Jonathan Tonglet</span>, Preslav Nakov, Iryna Gurevych</p>
+      <div class="pub-links">
+        <a class="chip" href="https://arxiv.org/abs/2609.33441">📄 Preprint</a>
+        <a class="chip" href="https://github.com/UKPLab/arxiv2026-mic">💻 Code</a>
+      </div>
+    </div>
+  </article>
 
+  <article class="pub-card" data-topics="">
+    <div class="pub-card__side"><span class="venue-pill">arXiv<small>preprint · 2026</small></span></div>
+    <div class="pub-card__body">
+      <h3 class="pub-title">Last Translation Benchmark</h3>
+      <p class="pub-authors">LTB authors and data contributors (200+)</p>
+      <div class="pub-links">
+        <a class="chip" href="https://arxiv.org/abs/2609.04173">📄 Preprint</a>
+        <a class="chip" href="https://huggingface.co/datasets/zouhar/last-translation-benchmark">🤗 Data</a>
+      </div>
+    </div>
+  </article>
 
+  <article class="pub-card" data-topics="geolocation">
+    <div class="pub-card__side"><span class="venue-pill">arXiv<small>preprint · 2025</small></span></div>
+    <div class="pub-card__body">
+      <h3 class="pub-title">Geolocation with Real Human Gameplay Data: A Large-Scale Dataset and Human-Like Reasoning Framework</h3>
+      <p class="pub-authors">Zirui Song, Jingpu Yang, Yuan Huang, <span class="me">Jonathan Tonglet</span>, Zeyu Zhang, Tao Cheng, Meng Fang, Iryna Gurevych, Xiuying Chen</p>
+      <div class="pub-links">
+        <a class="chip" href="https://arxiv.org/abs/2502.13759">📄 Preprint</a>
+        <a class="chip" href="https://huggingface.co/datasets/ShirohAO/tuxun">🤗 Data</a>
+      </div>
+    </div>
+  </article>
+</section>
+
+<p class="legend"><span class="eq">🎓</span> Equal contribution.</p>
+
+<script>
+(function(){
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.filter-chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.pub-card'));
+  var groups = Array.prototype.slice.call(document.querySelectorAll('[data-group]'));
+  var emptyMsg = document.getElementById('emptyMsg');
+  function cardTopics(card){ return (card.getAttribute('data-topics') || '').split(' ').filter(Boolean); }
+  function apply(topic){
+    var anyVisible = false;
+    cards.forEach(function(card){
+      var show = topic === 'all' || cardTopics(card).indexOf(topic) !== -1;
+      card.style.display = show ? '' : 'none';
+      if(show){ anyVisible = true; }
+    });
+    groups.forEach(function(g){
+      var vis = Array.prototype.slice.call(g.querySelectorAll('.pub-card')).some(function(c){ return c.style.display !== 'none'; });
+      g.style.display = vis ? '' : 'none';
+    });
+    emptyMsg.style.display = anyVisible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      apply(chip.getAttribute('data-topic'));
+    });
+  });
+})();
+</script>
