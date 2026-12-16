@@ -65,7 +65,7 @@ author_profile: true
       <div class="pub-links">
         <a class="chip" href="https://arxiv.org/abs/2508.21675">📄 Paper</a>
         <a class="chip" href="https://github.com/UKPLab/arxiv2025-misviz">💻 Code</a>
-        <a class="chip" href="https://ukplab.github.io/arxiv2025-misviz/">📝 Project</a>
+        <a class="chip" href="https://ukplab.github.io/acl2026-misviz/">📝 Project</a>
         <a class="chip" href="https://huggingface.co/datasets/UKPLab/misviz">🤗 Data</a>
       </div>
     </div>
@@ -79,7 +79,7 @@ author_profile: true
       <div class="pub-links">
         <a class="chip" href="https://arxiv.org/abs/2502.20503">📄 Paper</a>
         <a class="chip" href="https://github.com/UKPLab/arxiv2025-misleading-visualizations">💻 Code</a>
-        <a class="chip" href="https://ukplab.github.io/arxiv2025-misleading-visualizations/">📝 Project</a>
+        <a class="chip" href="https://ukplab.github.io/acl2026-misleading-visualizations/">📝 Project</a>
       </div>
     </div>
   </article>
